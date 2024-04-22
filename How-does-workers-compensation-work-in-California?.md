@@ -1,5 +1,6 @@
+How does workers compensation work in California?
 
-Workers' compensation is an insurance coverage which reimburses workers with wage replacements as well as medical benefits for those who are injured or fall ill during a work-related event or instance of exposure. Here's an overview of how the [workers' comp system functions in California](https://www.thehumancapitalhub.com/articles/workers-compensation-in-florida):
+Workers' compensation is an insurance coverage which reimburses workers with wage replacements as well as medical benefits for those who are injured or fall ill during a work-related event or instance of exposure. Here's an overview of how the [workers' comp system](https://www.thehumancapitalhub.com/articles/workers-compensation-in-florida) functions in California:
 
 Coverage
 - All but a few workers in California are guaranteed to get compensation once there's an injury incurred on the job. This also cover permanent, or temporary, seasonal or occasional workers. Independence contractors should be secured with their own individually approved coverage.
