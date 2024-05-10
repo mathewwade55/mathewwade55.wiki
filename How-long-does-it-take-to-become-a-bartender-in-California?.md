@@ -1,0 +1,12 @@
+Being a bartender in California involves the combination of courses, on-the-job training, and real job experience. A large number of people who intend to become bartenders can be prepared for the task in a few weeks to a year after they have specialized in bartending. It will depend on the individual, how much experience they have already and how quickly they absorb the skills. Many aspiring bartenders often wonder, '[Do you need a license to be a bartender in California?](https://apunkagames.in/do-you-need-a-license-to-be-a-bartender-in-california/)' as they consider the requirements for entering this profession.
+
+Bartending Programs
+Bars and tending schools and classes teach you the basics and cover the important stuff such as mixology, customer service, bar management, and responsible alcohol service. In California, most bartending courses remain 3-4 weeks, if you opt to go at a full-time schedule. Some community colleges, by the way, offer sixteen weeks bartending courses over a semester. Sessions teach people the initial steps, but life wins over with practical experience.
+
+Gaining Experience
+A lot of bartenders who are beginner part-time or play wait staff or cocktail server for 6 months up to a year in the beginning. This helps them to acquire the skills to make the drinks in a bar and make friends in this business before they work as bartenders. Some would just do prep work and cleaning in the hope of one day getting to tend a bar they grow to love. Eventually, they can rise up to assist more experienced bartenders as a sidekick.
+
+Licensing
+In California, anybody planning to serve alcohol on a bar or restaurant premises must complete a Responsible Beverage Service (RBS) course and pass an exam at the end of it. As for the Bartenders, they shall go through the License-getting way with the CA Department of Alcoholic Beverage Control, which will require a fee and a background check. One of the advantages of these permits is their short processing time, a month or less.
+
+To sum up, it is possible to go through the initial training within a week or so. However, if you are aiming at working as an independent bartender in California then spending at least half a year gaining real experience is necessary. However there are others that are already experienced in working in restaurants and they have the desire to learn the craft fast. Attitude of patience, commitment to obtain more knowledge on bartending, and making networking will become the route to success behind bar.
